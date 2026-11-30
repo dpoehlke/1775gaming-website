@@ -96,7 +96,7 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="mt-10 pt-8 border-t border-charcoal flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="font-body text-sm text-silver/60">
-            © 2025 1775 Gaming LLC. All Rights Reserved.
+            © {new Date().getFullYear()} 1775 Gaming LLC. All Rights Reserved.
           </p>
           <div className="flex items-center space-x-6">
             <Link
