@@ -43,6 +43,18 @@ const POSTS: Post[] = [
     published: true,
   },
   {
+    slug: "a-world-of-our-own",
+    category: "GAME ANNOUNCEMENT",
+    date: "November 30, 2026",
+    readTime: "4 min read",
+    title: "A World of Our Own: Introducing the Omniverse Ascension System",
+    excerpt:
+      "OMNIVERSE: Ascension now runs entirely on our own original ruleset, the Omniverse Ascension System. And the setting? Your real world, from the museum down the street to the station you pass every day.",
+    gradient: "from-scarlet/25 via-scarlet/8 to-transparent",
+    accentColor: "text-scarlet",
+    published: true,
+  },
+  {
     slug: "ar-combat-system",
     category: "AR / AI TECH",
     date: "May 7, 2026",
