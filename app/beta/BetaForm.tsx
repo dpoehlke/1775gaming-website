@@ -509,7 +509,7 @@ export default function BetaForm() {
         APPLICATION RECEIVED
       </h2>
       <p className="font-body text-silver/70 text-base lg:text-lg leading-relaxed max-w-lg mx-auto mb-10">
-        Welcome to the 1775 Gaming pioneer program,{" "}
+        Welcome to the Gaming Corps,{" "}
         <span className="text-white font-semibold">{formData.firstName}</span>. We
         will review your application and contact you at{" "}
         <span className="text-gold">{formData.email}</span> within 7 days.
@@ -540,7 +540,7 @@ export default function BetaForm() {
           <>
             <div className="text-center mb-10">
               <p className="font-body text-xs text-gold tracking-[0.45em] uppercase mb-3">
-                Pioneer Application
+                Gaming Corps Application
               </p>
               <h2 className="font-heading text-4xl lg:text-5xl text-white tracking-wide">
                 APPLY FOR BETA ACCESS

@@ -39,7 +39,7 @@ export default function BetaBanner() {
               Founding Beta Testers
             </p>
             <h2 className="font-heading text-5xl lg:text-6xl text-white tracking-wide mb-4">
-              BECOME A PIONEER
+              JOIN THE GAMING CORPS
             </h2>
             <p className="font-body text-silver/55 text-base max-w-lg leading-relaxed">
               Shape the future of Omniverse: Ascension as a founding beta tester.

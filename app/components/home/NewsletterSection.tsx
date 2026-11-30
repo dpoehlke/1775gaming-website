@@ -30,7 +30,7 @@ export default function NewsletterSection() {
 
       if (data.duplicate) {
         setSubmitted(true);
-        setMessage({ text: "You are already on the list, Pioneer.", type: "info" });
+        setMessage({ text: "You're already in the Corps. Good to see you again.", type: "info" });
         return;
       }
 
@@ -77,7 +77,7 @@ export default function NewsletterSection() {
           GET EARLY ACCESS
         </h2>
         <p className="font-body text-white/70 text-base lg:text-lg mb-12 leading-relaxed">
-          Join thousands of gamers on the waitlist for Omniverse: Ascension
+          Be one of the first to play Omniverse: Ascension.
         </p>
 
         {submitted ? (
@@ -85,10 +85,10 @@ export default function NewsletterSection() {
           <div className="bg-black/30 border border-white/20 p-10 backdrop-blur-sm">
             <div className="font-heading text-5xl text-gold mb-4">✓</div>
             <p className="font-heading text-3xl text-gold tracking-wide mb-3">
-              YOU ARE ENLISTED, SOLDIER.
+              WELCOME TO THE CORPS.
             </p>
             <p className="font-body text-white/70 text-sm leading-relaxed">
-              Welcome to the 1775 Gaming inner circle. We&rsquo;ll be in touch
+              You&rsquo;re officially part of the 1775 Gaming Corps. We&rsquo;ll be in touch
               with early access details when the mission goes live.
             </p>
             {message?.type === "info" && (
@@ -123,7 +123,7 @@ export default function NewsletterSection() {
                 disabled={loading}
                 className="px-8 py-4 font-body font-semibold text-sm uppercase tracking-widest text-marine-black bg-gold border border-gold hover:bg-gold/80 disabled:opacity-60 transition-colors duration-300 whitespace-nowrap"
               >
-                {loading ? "Enlisting…" : "Enlist Now"}
+                {loading ? "Joining…" : "Join the Corps"}
               </button>
             </form>
 
