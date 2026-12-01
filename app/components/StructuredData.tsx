@@ -37,7 +37,7 @@ export function VideoGameSchema() {
     "@type": "VideoGame",
     name: "Omniverse: Ascension",
     description:
-      "An AI-powered mobile RPG built on the Mutants & Masterminds 3e framework. Battle in augmented reality, track real-world health stats to power your hero, and experience a living game world driven by intelligent AI.",
+      "A mobile superhero RPG built on the Omniverse Ascension System, 1775 Gaming's own original tabletop-style ruleset. An AI Game Master runs your story on the real streets around you, and your real-world steps and workouts power your hero.",
     genre: ["RPG", "Action", "Adventure", "Superhero"],
     gamePlatform: ["iOS", "Android"],
     operatingSystem: ["iOS", "Android"],
@@ -56,13 +56,13 @@ export function VideoGameSchema() {
       price: "0",
       priceCurrency: "USD",
       description:
-        "Free to play with optional subscription tiers: Citizen, Household Hero, Neighborhood Hero, Superhero, Super Group",
+        "Free to play with optional subscription tiers: Starter, Hero, Legend and Founder. No ads.",
     },
     featureList: [
       "AI Game Master",
       "Augmented Reality Combat",
       "Health and Fitness Integration",
-      "Mutants and Masterminds 3e ruleset",
+      "Omniverse Ascension System, an original superhero ruleset",
       "AI-generated hero portraits",
       "Persistent narrative consequences",
       "Real-world geolocation integration",

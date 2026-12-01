@@ -6,7 +6,7 @@ import { VideoGameSchema } from "../components/StructuredData";
 export const metadata: Metadata = {
   title: "Games",
   description:
-    "Play Omniverse: Ascension — a first-of-its-kind AI-powered mobile RPG. Create your superhero, battle The Collective, and experience true TTRPG gameplay on mobile. Built on Mutants & Masterminds 3e.",
+    "Play Omniverse: Ascension — a first-of-its-kind AI-powered mobile RPG. Create your superhero, battle The Collective, and experience true TTRPG gameplay on mobile, built on our own original ruleset, the Omniverse Ascension System.",
   openGraph: {
     title: "Omniverse: Ascension | 1775 Gaming",
     description:

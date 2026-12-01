@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     "AI game master",
     "augmented reality gaming",
     "Omniverse Ascension",
-    "Mutants and Masterminds mobile",
+    "Omniverse Ascension System",
     "superhero RPG mobile",
     "health gaming",
     "fitness RPG",
