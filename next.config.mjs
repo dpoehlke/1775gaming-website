@@ -68,6 +68,27 @@ const nextConfig = {
         ],
       },
       {
+        // 1775 Live Translate plans + Stripe checkout. The 1775 account SDK loads supabase-js from
+        // jsDelivr and talks to the platform project; Stripe Checkout itself is a full-page redirect.
+        // Listed after the site-wide rule so this CSP overrides it for these pages only.
+        source: '/live-translate/:path*',
+        headers: [
+          {
+            key: 'Content-Security-Policy',
+            value: [
+              "default-src 'self'",
+              "script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://www.googletagmanager.com https://www.google-analytics.com",
+              "style-src 'self' 'unsafe-inline'",
+              "img-src 'self' data: https:",
+              "font-src 'self'",
+              "connect-src 'self' https://ksizqvecclwvevfzdjnb.supabase.co https://www.google-analytics.com https://analytics.google.com",
+              "form-action 'self' https://checkout.stripe.com",
+              "frame-ancestors 'none'",
+            ].join('; '),
+          },
+        ],
+      },
+      {
         // After-Hours Lead Kit demo + owner console (static files in public/leadkit).
         // Listed after the site-wide rule so this CSP overrides it for these pages only:
         // they load the chat widget from, and call, the Lead Kit Supabase functions.
