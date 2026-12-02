@@ -37,6 +37,10 @@ export default function DeleteAccountPage() {
           <li>Your sign-in (email and password) and profile.</li>
           <li>Plans, purchases and remaining translation minutes linked to the account.</li>
           <li>Usage records (when translation ran and for how long).</li>
+          <li>
+            The unlock key for Live Translate recordings. Recordings saved on your phone can never be opened again after
+            that, so delete them in the app or uninstall it.
+          </li>
         </ul>
 
         <h2 className="font-heading text-3xl mt-10">What is kept, and for how long</h2>
