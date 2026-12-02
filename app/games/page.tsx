@@ -23,7 +23,6 @@ const FEATURES = [
   "World building based on real-world data — local landmarks, weather, and current events woven into your campaign",
   "Customized character portraits based on your archetype, demographics, and appearance",
   "Custom animations, idle movements, and a personalized Origin Story Reveal you can share to social media",
-  "AI Game Master powered by Gemini Imagen 3",
   "Persistent consequences — your choices echo across every session",
 ];
 

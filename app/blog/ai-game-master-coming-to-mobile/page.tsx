@@ -117,9 +117,9 @@ export default function BlogPostPage() {
             Not anymore.
           </p>
           <p className="font-body text-silver/75 text-base leading-relaxed">
-            OMNIVERSE: Ascension is built on the{" "}
+            OMNIVERSE: Ascension is built on our own{" "}
             <span className="text-gold font-semibold">
-              Mutants &amp; Masterminds 3e
+              Omniverse Ascension System
             </span>{" "}
             ruleset and will play exactly like a full campaign. Your choices
             shape the world. NPCs remember your reputation. The story bends
@@ -162,7 +162,7 @@ export default function BlogPostPage() {
               that reacts to what you actually do
             </BulletItem>
             <BulletItem>
-              True TTRPG rules on mobile — Mutants &amp; Masterminds 3e, in
+              True TTRPG rules on mobile — the Omniverse Ascension System, in
               your pocket
             </BulletItem>
             <BulletItem>
@@ -201,6 +201,20 @@ export default function BlogPostPage() {
               {tag}
             </span>
           ))}
+        </div>
+
+        {/* Editor's note: ruleset change */}
+        <div className="border-l-2 border-gold/50 pl-5 py-1">
+          <p className="font-body text-silver/55 text-sm leading-relaxed">
+            <span className="text-gold font-semibold">Editor&apos;s note (December 2026):</span>{" "}
+            This post originally described OMNIVERSE: Ascension as built on a licensed
+            third-party tabletop ruleset. The game now runs on our own in-house engine, the
+            Omniverse Ascension System (OAS), and this post has been updated to match.{" "}
+            <Link href="/blog/a-world-of-our-own" className="text-gold underline underline-offset-4 hover:text-scarlet">
+              Read the announcement
+            </Link>
+            .
+          </p>
         </div>
 
         {/* CTA box */}

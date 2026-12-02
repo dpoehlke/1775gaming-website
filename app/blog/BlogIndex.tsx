@@ -101,17 +101,6 @@ const POSTS: Post[] = [
     published: true,
   },
   {
-    slug: "mutants-masterminds-framework",
-    category: "GAME DEV",
-    date: "March 31, 2026",
-    readTime: "7 min read",
-    title: "Why We Built on Mutants & Masterminds 3e",
-    excerpt:
-      "Green Ronin's legendary tabletop framework gives Omniverse its mechanical backbone. We explain the licensing deal, what M&M 3e brings to mobile, and how we're adapting it for touchscreen play.",
-    gradient: "from-rose-700/25 via-rose-700/8 to-transparent",
-    accentColor: "text-rose-400",
-  },
-  {
     slug: "heroic-momentum-part-1",
     category: "HEALTH GAMING",
     date: "May 22, 2026",

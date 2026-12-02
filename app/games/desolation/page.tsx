@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { VideoGameSchema } from "../../components/StructuredData";
+import { DesolationGameSchema } from "../../components/StructuredData";
 
 export const metadata: Metadata = {
   title: "Desolation: A World Ravaged by War | 1775 Gaming",
@@ -35,7 +35,7 @@ const STATS = [
 export default function DesolationPage() {
   return (
     <>
-      <VideoGameSchema />
+      <DesolationGameSchema />
 
       {/* ─── HERO ─── */}
       <section className="relative py-28 px-4 border-b border-white/8 overflow-hidden">

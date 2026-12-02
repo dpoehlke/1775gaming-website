@@ -76,6 +76,42 @@ export function VideoGameSchema() {
   );
 }
 
+export function DesolationGameSchema() {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    name: "Desolation",
+    description:
+      "A post-apocalyptic survival game where your choices matter. Lead your village through the wastes, forge alliances, or build an empire. In development.",
+    genre: ["Survival", "Strategy", "Post-Apocalyptic"],
+    gamePlatform: ["PC", "Console"],
+    playMode: "SinglePlayer",
+    applicationCategory: "Game",
+    url: "https://www.1775gaming.com/games/desolation",
+    publisher: {
+      "@type": "Organization",
+      name: "1775 Gaming LLC",
+      url: "https://www.1775gaming.com",
+    },
+    author: {
+      "@type": "Person",
+      name: "Darin Oehlke",
+    },
+    featureList: [
+      "Village management where your choices reshape settlements",
+      "Multiple paths to victory: diplomacy, trade, exploration or conquest",
+      "Faction reputation and lasting consequences",
+      "AI-driven NPCs with their own motivations",
+    ],
+  };
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+    />
+  );
+}
+
 export function BlogPostSchema({
   title,
   description,
