@@ -45,7 +45,7 @@ export default function LiveTranslatePage() {
           the 1st and don&apos;t roll over; top-up minutes never expire. Pro renews monthly until you cancel. Translation is
           machine-generated and can be wrong: don&apos;t rely on it for medical, legal or emergency decisions. Questions:{" "}
           <a className="underline" href="mailto:customer-service@1775gaming.com">customer-service@1775gaming.com</a>.{" "}
-          <a className="underline" href="/terms">Terms</a> ·{" "}
+          <a className="underline" href="/terms/live-translate">Terms</a> ·{" "}
           <a className="underline" href="/privacy/live-translate.html">Privacy</a>
         </p>
       </div>
