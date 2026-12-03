@@ -89,15 +89,16 @@ const POSTS: Post[] = [
     published: true,
   },
   {
-    slug: "mutants-masterminds-framework",
+    slug: "building-the-oas-engine",
     category: "GAME DEV",
     date: "March 31, 2026",
     readTime: "7 min read",
-    title: "Why We Built on Mutants & Masterminds 3e",
+    title: "We Rebuilt the Engine From Scratch: Introducing OAS",
     excerpt:
-      "Green Ronin's legendary tabletop framework gives Omniverse its mechanical backbone. We explain the licensing deal, what M&M 3e brings to mobile, and how we're adapting it for touchscreen play.",
+      "We started on a licensed third-party ruleset — and it kept breaking under the weight of our homebrew. So we made the hard call and built our own from the ground up: the Omniverse Ascension System. Here's why, and what it unlocks for every game we ship next.",
     gradient: "from-rose-700/25 via-rose-700/8 to-transparent",
     accentColor: "text-rose-400",
+    published: true,
   },
   {
     slug: "heroic-momentum-part-1",
@@ -160,7 +161,7 @@ function InlineNewsletter() {
       const data = await res.json();
       if (data.duplicate) {
         setSubmitted(true);
-        setStatusMsg("You are already on the list, Pioneer.");
+        setStatusMsg("You're already in the Corps. Good to see you again.");
         return;
       }
       if (!res.ok) {
@@ -205,7 +206,7 @@ function InlineNewsletter() {
               <div className="text-center space-y-1">
                 <div className="px-8 py-3 border border-gold/40 bg-gold/10">
                   <span className="font-body text-gold text-sm font-semibold uppercase tracking-widest">
-                    You&apos;re Enlisted ✓
+                    You&apos;re in the Corps ✓
                   </span>
                 </div>
                 {statusMsg && (
@@ -231,7 +232,7 @@ function InlineNewsletter() {
                     disabled={loading}
                     className="px-6 py-3 bg-gold font-body font-semibold text-xs uppercase tracking-widest text-marine-black hover:bg-gold/80 transition-colors disabled:opacity-60 whitespace-nowrap"
                   >
-                    {loading ? "Enlisting…" : "Enlist Now"}
+                    {loading ? "Joining…" : "Join the Corps"}
                   </button>
                 </form>
                 {statusMsg && (
@@ -448,18 +449,18 @@ export default function BlogPage() {
             Don&apos;t Miss a Drop
           </p>
           <h2 className="font-heading text-5xl lg:text-6xl text-white tracking-wide mb-4">
-            STAY IN THE FIGHT
+            JOIN THE GAMING CORPS
           </h2>
           <p className="font-body text-silver/55 text-base mb-10 leading-relaxed">
-            Follow the mission. Join the beta. Be part of what we&apos;re
-            building.
+            A crew of like-minded gamers following the mission. Get the
+            briefings, test the games, help shape what we build next.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
               href="/beta"
               className="w-full sm:w-auto px-8 py-3 font-body font-semibold text-sm uppercase tracking-widest text-white bg-scarlet hover:bg-scarlet/80 transition-colors duration-300 text-center"
             >
-              Join the Beta →
+              Join the Corps →
             </Link>
             <Link
               href="/about"

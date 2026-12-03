@@ -119,9 +119,10 @@ export default function BlogPostPage() {
           <p className="font-body text-silver/75 text-base leading-relaxed">
             OMNIVERSE: Ascension is built on the{" "}
             <span className="text-gold font-semibold">
-              Mutants &amp; Masterminds 3e
+              Omniverse Ascension System (OAS)
             </span>{" "}
-            ruleset and will play exactly like a full campaign. Your choices
+            — our own ruleset, built from the ground up — and will play exactly
+            like a full campaign. Your choices
             shape the world. NPCs remember your reputation. The story bends
             around you, not a pre-written script.
           </p>
@@ -162,7 +163,7 @@ export default function BlogPostPage() {
               that reacts to what you actually do
             </BulletItem>
             <BulletItem>
-              True TTRPG rules on mobile — Mutants &amp; Masterminds 3e, in
+              True TTRPG rules on mobile — the Omniverse Ascension System, in
               your pocket
             </BulletItem>
             <BulletItem>

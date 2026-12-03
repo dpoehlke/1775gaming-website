@@ -6,7 +6,7 @@ import { VideoGameSchema } from "../components/StructuredData";
 export const metadata: Metadata = {
   title: "Games",
   description:
-    "Play Omniverse: Ascension — a first-of-its-kind AI-powered mobile RPG. Create your superhero, battle The Collective, and experience true TTRPG gameplay on mobile. Built on Mutants & Masterminds 3e.",
+    "Play Omniverse: Ascension — a first-of-its-kind AI-powered mobile RPG. Create your superhero, battle The Collective, and experience true TTRPG gameplay on mobile. Powered by our proprietary Omniverse Ascension System (OAS).",
   openGraph: {
     title: "Omniverse: Ascension | 1775 Gaming",
     description:
@@ -28,7 +28,7 @@ const FEATURES = [
 ];
 
 const STATS = [
-  { value: "M&M 3e", label: "Framework" },
+  { value: "OAS", label: "Engine" },
   { value: "iOS + Android", label: "Platform" },
   { value: "2026", label: "Beta Year" },
   { value: "Free to Play", label: "Model" },

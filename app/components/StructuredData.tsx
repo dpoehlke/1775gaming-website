@@ -37,7 +37,7 @@ export function VideoGameSchema() {
     "@type": "VideoGame",
     name: "Omniverse: Ascension",
     description:
-      "An AI-powered mobile RPG built on the Mutants & Masterminds 3e framework. Battle in augmented reality, track real-world health stats to power your hero, and experience a living game world driven by intelligent AI.",
+      "An AI-powered mobile RPG built on the proprietary Omniverse Ascension System (OAS). Battle in augmented reality, track real-world health stats to power your hero, and experience a living game world driven by intelligent AI.",
     genre: ["RPG", "Action", "Adventure", "Superhero"],
     gamePlatform: ["iOS", "Android"],
     operatingSystem: ["iOS", "Android"],
@@ -62,7 +62,7 @@ export function VideoGameSchema() {
       "AI Game Master",
       "Augmented Reality Combat",
       "Health and Fitness Integration",
-      "Mutants and Masterminds 3e ruleset",
+      "Omniverse Ascension System (OAS) ruleset",
       "AI-generated hero portraits",
       "Persistent narrative consequences",
       "Real-world geolocation integration",

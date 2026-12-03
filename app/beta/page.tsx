@@ -5,7 +5,7 @@ import BetaForm from "./BetaForm";
 export const metadata: Metadata = {
   title: "Join the Beta",
   description:
-    "Become a founding beta tester for Omniverse: Ascension. Get early access, shape the game, and earn permanent Founder status. Limited spots available — apply now.",
+    "Join the Gaming Corps as a founding beta tester for Omniverse: Ascension. Get early access, shape the game, and earn permanent Founder status. Limited spots available — apply now.",
 };
 
 /* ─── Benefit icons (server-safe SVGs, no hooks) ─── */
@@ -50,6 +50,9 @@ const BENEFITS = [
   { Icon: ChatIcon, title: "Direct Access", body: "Talk directly to the developer" },
 ];
 
+/* ─── Counter only shows once there's a number worth showing ─── */
+const COUNTER_THRESHOLD = 50;
+
 /* ─── Server-side pioneer count ─── */
 async function getPioneerCount(): Promise<number> {
   try {
@@ -87,11 +90,11 @@ export default async function BetaPage() {
             Limited Spots Available
           </p>
           <h1 className="font-heading text-7xl sm:text-9xl lg:text-[9rem] text-white tracking-wide leading-none">
-            BECOME A PIONEER
+            JOIN THE GAMING CORPS
           </h1>
           <p className="font-body text-silver/75 text-base sm:text-lg lg:text-xl leading-relaxed max-w-2xl mx-auto">
-            Join the founding beta team for Omniverse: Ascension and help shape
-            the future of AI-powered mobile gaming
+            Join the founding beta team for Omniverse: Ascension. Gamers, tabletop
+            players and builders shaping the future of AI-powered mobile gaming together
           </p>
         </div>
         {/* Scroll indicator */}
@@ -118,18 +121,31 @@ export default async function BetaPage() {
         </div>
       </section>
 
-      {/* ─── PIONEER COUNTER ─── */}
+      {/* ─── CORPS COUNTER ─── */}
       <section className="py-12 px-4 bg-marine-black border-b border-white/5">
         <div className="max-w-2xl mx-auto text-center">
-          <p className="font-heading text-7xl lg:text-8xl text-scarlet tracking-wide leading-none mb-1">
-            {pioneerCount}
-          </p>
-          <p className="font-heading text-2xl lg:text-3xl text-gold tracking-[0.15em] uppercase mb-2">
-            Pioneers Have Enlisted
-          </p>
-          <p className="font-body text-silver/45 text-sm uppercase tracking-widest">
-            Join Them
-          </p>
+          {pioneerCount >= COUNTER_THRESHOLD ? (
+            <>
+              <p className="font-heading text-7xl lg:text-8xl text-scarlet tracking-wide leading-none mb-1">
+                {pioneerCount}
+              </p>
+              <p className="font-heading text-2xl lg:text-3xl text-gold tracking-[0.15em] uppercase mb-2">
+                Have Joined the Corps
+              </p>
+              <p className="font-body text-silver/45 text-sm uppercase tracking-widest">
+                Fall In With Them
+              </p>
+            </>
+          ) : (
+            <>
+              <p className="font-heading text-4xl lg:text-5xl text-gold tracking-[0.15em] uppercase mb-2">
+                Founding Corps: Now Recruiting
+              </p>
+              <p className="font-body text-silver/45 text-sm uppercase tracking-widest">
+                Get in on the ground floor
+              </p>
+            </>
+          )}
         </div>
       </section>
 
@@ -140,7 +156,7 @@ export default async function BetaPage() {
       <section className="py-20 px-4 bg-marine-black border-t border-white/5">
         <div className="max-w-3xl mx-auto text-center">
           <p className="font-body text-xs text-silver/40 uppercase tracking-widest mb-10">
-            Join Players From Around the World
+            Founding Corps Numbers
           </p>
 
           <div className="flex justify-center -space-x-3 mb-10">
@@ -159,11 +175,8 @@ export default async function BetaPage() {
             </div>
           </div>
 
-          <blockquote className="font-body text-silver/60 text-lg italic mb-4 max-w-md mx-auto">
-            &ldquo;This is exactly what mobile gaming has been missing.&rdquo;
-          </blockquote>
-          <p className="font-body text-xs text-silver/35 uppercase tracking-widest">
-            — Beta Tester, Chicago IL
+          <p className="font-body text-silver/60 text-lg mb-4 max-w-md mx-auto">
+            Founding numbers are still open. Claim yours.
           </p>
         </div>
       </section>
