@@ -141,8 +141,7 @@ export default function BlogPostPage() {
             YOUR FACE ON THE FRONT PAGE
           </h2>
           <p className="font-body text-silver/75 text-base leading-relaxed">
-            Roll your stats. Write your backstory. Then watch{" "}
-            <span className="text-gold font-semibold">Gemini Imagen 3</span>{" "}
+            Roll your stats. Write your backstory. Then watch the AI
             turn your imagination into a full hero portrait — unique to you,
             generated on the spot. No stock art. No generic avatars. Your
             superhero, visualized.
