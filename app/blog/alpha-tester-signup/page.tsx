@@ -149,7 +149,7 @@ export default function AlphaTesterSignupArticle() {
             <div>
               <p className="font-heading text-lg text-purple-300 tracking-wide mb-1">QUICKSTART HEROES</p>
               <p className="font-body text-silver/65 text-sm leading-relaxed">
-                Six ready-to-play character builds — Brick, Blaster, Speedster, Mystic, Martial Artist, Gadgeteer — balanced for street-level play under the Omniverse Ascension System. We want to know if they feel good from minute one.
+                Six ready-to-play character builds — Brick, Blaster, Speedster, Mystic, Martial Artist, Gadgeteer — balanced for street-level play under the Omniverse Ascension System (OAS) ruleset. We want to know if they feel good from minute one.
               </p>
             </div>
           </div>
@@ -247,20 +247,6 @@ export default function AlphaTesterSignupArticle() {
               Apply for Alpha Access →
             </Link>
           </div>
-        </div>
-
-        {/* Editor's note: ruleset change */}
-        <div className="border-l-2 border-gold/50 pl-5 py-1">
-          <p className="font-body text-silver/55 text-sm leading-relaxed">
-            <span className="text-gold font-semibold">Editor&apos;s note (December 2026):</span>{" "}
-            This post originally described OMNIVERSE: Ascension as built on a licensed
-            third-party tabletop ruleset. The game now runs on our own in-house engine, the
-            Omniverse Ascension System (OAS), and this post has been updated to match.{" "}
-            <Link href="/blog/a-world-of-our-own" className="text-gold underline underline-offset-4 hover:text-scarlet">
-              Read the announcement
-            </Link>
-            .
-          </p>
         </div>
 
       </article>

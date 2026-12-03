@@ -26,7 +26,7 @@ const TIERS = [
   {
     tier: 4, name: 'Founder', price: 35.99, annualPrice: 345.50,
     capsPerDay: 500, maxCharacters: Infinity, color: '#8b5cf6',
-    features: ['Everything in Legend', '~500 GM messages/day', '100 AI portraits/day', 'Priority model access (Sonnet 4.6)', 'Early M&M 4E content access', 'Named credit in app', 'Exclusive Founder cosmetics'],
+    features: ['Everything in Legend', '~500 GM messages/day', '100 AI portraits/day', 'Priority model access (Sonnet 4.6)', 'Early access to new OAS ruleset content', 'Named credit in app', 'Exclusive Founder cosmetics'],
   },
 ]
 

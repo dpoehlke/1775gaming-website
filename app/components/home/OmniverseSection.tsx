@@ -77,11 +77,12 @@ export default function OmniverseSection() {
             </h2>
 
             <p className="font-body text-silver/75 text-base lg:text-lg leading-relaxed max-w-lg">
-              An AI-powered mobile RPG built on our own original ruleset, the{" "}
-              <span className="text-gold font-semibold">Omniverse Ascension System</span>.
-              Battle in augmented reality, track your real-world health
-              stats to power your hero, and experience a living game world driven
-              by intelligent AI.
+              An AI-powered mobile RPG powered by our own{" "}
+              <span className="text-gold font-semibold">Omniverse Ascension System (OAS)</span>{" "}
+              — a proprietary engine and ruleset built from the ground up. Battle
+              in augmented reality, track your real-world health stats to power
+              your hero, and experience a living game world driven by intelligent
+              AI.
             </p>
 
             {/* Feature pills */}

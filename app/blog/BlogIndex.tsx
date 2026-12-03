@@ -136,6 +136,18 @@ const POSTS: Post[] = [
     accentColor: "text-amber-400",
     published: true,
   },
+  {
+    slug: "building-the-oas-engine",
+    category: "GAME DEV",
+    date: "March 31, 2026",
+    readTime: "6 min read",
+    title: "We Rebuilt the Engine From Scratch: Introducing OAS",
+    excerpt:
+      "Omniverse: Ascension no longer runs on a licensed third-party ruleset. We rebuilt the backend from the ground up as the Omniverse Ascension System — a proprietary engine and ruleset built for AI-driven mobile play.",
+    gradient: "from-gold/25 via-gold/8 to-transparent",
+    accentColor: "text-gold",
+    published: true,
+  },
 ];
 
 // Newsletter component (inline, between grid rows)

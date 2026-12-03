@@ -219,16 +219,25 @@ export default function AboutPage() {
                 them.
               </p>
               <p className="font-body text-silver/70 text-sm leading-relaxed">
-                The first title I&apos;m producing is a mobile game built on
-                M&amp;M. Regardless of your personal feelings on AI, the
-                advances in LLMs provide a unique opportunity. With explicit
-                instructions to adhere to the core rulebooks, several hundred
-                pages of custom homebrew lore, original world and campaign
-                building, and dozens of fully fleshed original NPCs and villains
-                — many of them characters I played myself over the years — I am
-                bringing to the palm of your hand the kind of immersive world
-                you might get sitting at someone&apos;s dining room table on a
-                Saturday afternoon.
+                The first title I&apos;m producing is a mobile game that started
+                life on a licensed third-party tabletop framework. But as I kept
+                trying to bolt on several hundred pages of custom homebrew lore,
+                original world and campaign building, and dozens of fully fleshed
+                original NPCs and villains — many of them characters I played
+                myself over the years — that borrowed scaffolding kept buckling
+                under the weight of it. We eventually made the hard call: it
+                simply wasn&apos;t going to work. So we started fresh and built
+                our own system from the ground up — the{" "}
+                <span className="text-gold font-semibold">
+                  Omniverse Ascension System (OAS)
+                </span>
+                , a proprietary engine and ruleset of our own. It not only
+                simplified everything, it gave us a foundation we can layer
+                future titles on top of, like Desolation. Regardless of your
+                personal feelings on AI, the advances in LLMs provide a unique
+                opportunity, and with OAS I am bringing to the palm of your hand
+                the kind of immersive world you might get sitting at
+                someone&apos;s dining room table on a Saturday afternoon.
               </p>
               <p className="font-body text-silver/70 text-sm leading-relaxed">
                 I hope you enjoy Omniverse: Ascension half as much as I have had
