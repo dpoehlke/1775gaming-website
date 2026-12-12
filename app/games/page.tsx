@@ -213,7 +213,7 @@ export default function GamesPage() {
         </div>
       </section>
 
-      {/* ─── FRACTURE (free beta, browser) ─── */}
+      {/* ─── FRACTURE (free alpha, browser) ─── */}
       <section className="py-24 px-4 bg-marine-black border-b border-white/5">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
@@ -232,14 +232,14 @@ export default function GamesPage() {
               />
               <div className="absolute top-4 left-4 bg-scarlet px-3 py-1">
                 <span className="font-body text-[10px] font-bold uppercase tracking-widest text-white">
-                  Beta
+                  Alpha
                 </span>
               </div>
             </a>
 
             <div className="space-y-6">
               <p className="font-body text-xs text-gold tracking-[0.45em] uppercase">
-                Free Beta · Play in Your Browser
+                Free Alpha · Play in Your Browser
               </p>
               <h2 className="font-heading text-6xl lg:text-7xl text-white leading-none tracking-wide">
                 FRACTURE
@@ -260,8 +260,8 @@ export default function GamesPage() {
                 five bot commanders. No download, no sign-in.
               </p>
               <p className="font-body text-silver/50 text-sm leading-relaxed">
-                This beta is solo play against bots. Online multiplayer and
-                more features are coming in a future update.
+                This alpha is solo play against bots. The full game, with
+                online multiplayer and more, launches later.
               </p>
               <div className="flex flex-wrap gap-4 pt-2">
                 <a
@@ -270,7 +270,7 @@ export default function GamesPage() {
                   rel="noopener"
                   className="px-8 py-3 font-body font-semibold text-sm uppercase tracking-widest text-white bg-scarlet hover:bg-scarlet/80 transition-colors duration-300"
                 >
-                  Play Free Beta
+                  Play Free Alpha
                 </a>
               </div>
             </div>
