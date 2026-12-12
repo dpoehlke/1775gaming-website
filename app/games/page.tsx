@@ -26,6 +26,9 @@ const FEATURES = [
   "Persistent consequences — your choices echo across every session",
 ];
 
+const FRACTURE_URL = "https://fracture-six.vercel.app";
+const FRACTURE_TAGS = ["Turn-Based Strategy", "4 Factions", "Browser", "Free"];
+
 const STATS = [
   { value: "OAS", label: "Original Ruleset" },
   { value: "iOS + Android", label: "Platform" },
@@ -207,6 +210,71 @@ export default function GamesPage() {
               </p>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* ─── FRACTURE (free beta, browser) ─── */}
+      <section className="py-24 px-4 bg-marine-black border-b border-white/5">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+            <a
+              href={FRACTURE_URL}
+              target="_blank"
+              rel="noopener"
+              className="relative block border border-white/10 hover:border-gold/40 transition-colors duration-300 overflow-hidden"
+            >
+              <Image
+                src="/images/fracture-feature.jpg"
+                alt="FRACTURE — Earth cracked into four faction-colored shards"
+                width={1024}
+                height={500}
+                className="w-full h-auto object-cover"
+              />
+              <div className="absolute top-4 left-4 bg-scarlet px-3 py-1">
+                <span className="font-body text-[10px] font-bold uppercase tracking-widest text-white">
+                  Beta
+                </span>
+              </div>
+            </a>
+
+            <div className="space-y-6">
+              <p className="font-body text-xs text-gold tracking-[0.45em] uppercase">
+                Free Beta · Play in Your Browser
+              </p>
+              <h2 className="font-heading text-6xl lg:text-7xl text-white leading-none tracking-wide">
+                FRACTURE
+              </h2>
+              <div className="flex flex-wrap gap-2 pt-1">
+                {FRACTURE_TAGS.map((tag) => (
+                  <span
+                    key={tag}
+                    className="font-body text-xs uppercase tracking-wider text-silver/60 border border-white/15 px-3 py-1.5 bg-white/5"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              <p className="font-body text-silver/75 text-sm lg:text-base leading-relaxed">
+                Four powers, one Earth. Lead the Humans, Mutants, AI or Aliens —
+                each with its own way to win — and take the planet from up to
+                five bot commanders. No download, no sign-in.
+              </p>
+              <p className="font-body text-silver/50 text-sm leading-relaxed">
+                This beta is solo play against bots. Online multiplayer and
+                more features are coming in a future update.
+              </p>
+              <div className="flex flex-wrap gap-4 pt-2">
+                <a
+                  href={FRACTURE_URL}
+                  target="_blank"
+                  rel="noopener"
+                  className="px-8 py-3 font-body font-semibold text-sm uppercase tracking-widest text-white bg-scarlet hover:bg-scarlet/80 transition-colors duration-300"
+                >
+                  Play Free Beta
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
